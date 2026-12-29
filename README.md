@@ -105,9 +105,9 @@ rayssa = {
 <!--START_REPOS-->
 | Repositório | Descrição | Linguagem | Atualizado em |
 | :--- | :--- | :--- | :--- |
-| **[IC](https://github.com/rayresend/IC)** | Simulador modular em Python de trajetórias de evacuação (CTRW · M0, M1, M2). | `Python` | — |
-| **[youflow-mcp](https://github.com/rayresend/youflow-mcp)** | Servidor Model Context Protocol (MCP) em Python. | `Python` | — |
-| **[jogo-da-memoria](https://github.com/rayresend/jogo-da-memoria)** | Jogo da memória em VHDL para FPGA DE10-Lite. | `VHDL` | — |
+| **[jogo-da-memoria](https://github.com/rayresend/jogo-da-memoria)** | Jogo da memória (estilo Genius) implementado no VHDL com placa DE10-lite | `VHDL` | 02/12/2026 |
+| **[youflow-mcp](https://github.com/rayresend/youflow-mcp)** | Sem descrição. | `Python` | 28/11/2026 |
+| **[QuadroDeEstudos](https://github.com/rayresend/QuadroDeEstudos)** | Sem descrição. | `JavaScript` | 01/11/2026 |
 <!--END_REPOS-->
 
 <br />
