@@ -64,9 +64,7 @@ Olá, eu sou a Rayssa! Curso **Engenharia de Software na UNIFEI** (Campus Pouso 
 ### 📊 Atividade no GitHub
 
 <div align="center">
-  <img height="158" src="https://github-readme-stats.vercel.app/api?username=rayresend&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=a5b4fc&icon_color=a5b4fc&text_color=c9d1d9&border_color=30363d&border_radius=8&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayresend&layout=compact&langs_count=6&bg_color=0d1117&title_color=a5b4fc&text_color=c9d1d9&border_color=30363d&border_radius=8&locale=pt-br" alt="Linguagens mais usadas" />
-
+  
   <br /><br />
 
   <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=rayresend&bg_color=0d1117&color=8b949e&line=a5b4fc&point=e6edf3&area=true&area_color=a5b4fc&custom_title=Atividade%20de%20commits&radius=8" alt="Gráfico de atividade de commits" />
